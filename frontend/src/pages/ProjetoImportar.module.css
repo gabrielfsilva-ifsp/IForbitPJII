@@ -1,0 +1,212 @@
+.pagina {
+  min-height: 100dvh;
+  background:
+    radial-gradient(ellipse at 15% 0%, rgba(57, 255, 20, 0.05) 0%, transparent 45%),
+    transparent;
+}
+
+.conteudo {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4) var(--space-10);
+}
+
+.cabecalho {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+}
+
+.voltar {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0;
+  background: none;
+  border: none;
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: color var(--transition-fast);
+}
+
+.voltar:hover {
+  color: var(--accent-muted);
+}
+
+.titulo {
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-semibold);
+  line-height: 1.2;
+  margin: 0;
+}
+
+.painelErro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  background: var(--bg-secondary);
+  border: 1px solid var(--danger);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--space-5);
+}
+
+.painelErroTexto {
+  color: var(--danger);
+  font-size: var(--fs-base);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.cartaoInfo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--space-6);
+}
+
+.cartaoInfoCabecalho {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--accent-muted);
+}
+
+.cartaoInfoTitulo {
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  line-height: 1.2;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.listaChecks {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.itemCheck {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  font-size: var(--fs-sm);
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+.itemCheck svg {
+  flex-shrink: 0;
+  color: var(--accent-muted);
+  margin-top: 1px;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.zonaArquivo {
+  display: block;
+}
+
+.entradaArquivo {
+  display: none;
+}
+
+.rotuloArquivo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-8) var(--space-4);
+  background: var(--bg-tertiary);
+  border: 2px dashed var(--border);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  text-align: center;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.rotuloArquivo:hover {
+  border-color: var(--accent-muted);
+  background: var(--bg-elevated);
+}
+
+.zonaConteudo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text-secondary);
+}
+
+.zonaTexto {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.nomeArquivo {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
+}
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-3);
+}
+
+.avisoLimite {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  background: var(--bg-secondary);
+  border: 1px solid var(--warning);
+  border-radius: var(--radius-lg);
+}
+
+.avisoLimite svg {
+  flex-shrink: 0;
+  color: var(--warning);
+}
+
+.avisoLimiteTexto {
+  font-size: var(--fs-base);
+  color: var(--warning);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.centro {
+  padding: var(--space-10) var(--space-4);
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 767px) {
+  .conteudo {
+    padding: var(--space-5) var(--space-4) var(--space-8);
+  }
+
+  .acoes {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+}

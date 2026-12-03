@@ -1,0 +1,10 @@
+As máscaras de ROM (esp32_rev300_rom.elf, esp32s3_rev0_rom.elf) são do
+projeto oficial da Espressif "esp-rom-elfs", release 20260528, licença
+Apache-2.0: https://github.com/espressif/esp-rom-elfs/releases
+Integridade: SHA-256 conferido contra os pins do esp32sim
+(tools/fetch-rom-elfs.sh) — esp32_rev300_rom.elf 920b7063…,
+esp32s3_rev0_rom.elf c0ce0f33….
+
+Os firmwares de demonstração em fw/public/ vêm do repositório esp32sim
+(MIT) — os avisos de terceiros acompanhados (NOTICE.txt) listam os
+componentes vinculados e suas licenças.

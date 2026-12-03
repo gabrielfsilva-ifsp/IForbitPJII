@@ -1,0 +1,58 @@
+.grupo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.rotulo {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--text-secondary);
+}
+
+.rotuloLinha {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.entrada {
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-size: var(--fs-base);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  outline: none;
+  resize: vertical;
+}
+
+.entrada:focus {
+  border-color: var(--accent-neon);
+  box-shadow: 0 0 0 3px rgba(57, 255, 20, 0.15);
+}
+
+.entrada::placeholder {
+  color: var(--text-disabled);
+}
+
+.entradaErro,
+.entradaErro:focus {
+  border-color: var(--danger);
+  box-shadow: 0 0 0 3px rgba(255, 68, 68, 0.15);
+}
+
+.hint {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.erro {
+  font-size: var(--fs-xs);
+  color: var(--danger);
+}

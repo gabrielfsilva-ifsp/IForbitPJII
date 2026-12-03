@@ -1,0 +1,5 @@
+{
+ "board": "waveshare-lcd4b", "flash_mb": 16, "psram_mb": 8,
+ "files": { "rom": "esp32s3_rev0_rom.elf", "bootloader": "public/panel-bootloader.bin", "ptable": "public/panel-ptable.bin", "app": "public/panel-demo.bin", "script": "public/panel-sid.txt" },
+ "flash_at": { "0x610000": "public/energydata.json" }
+}

@@ -1,0 +1,141 @@
+.secao {
+  margin-top: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-2);
+}
+
+.tituloGrupo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.iconeTitulo {
+  color: var(--accent-neon);
+}
+
+.tituloSecao {
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.ctaCluster {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.tagNivelLogico {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.faixaModelos {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.chipModelo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  padding: var(--space-1) var(--space-3);
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.chipModelo:hover {
+  border-color: var(--accent-neon);
+}
+
+.chipAtivo {
+  border-color: var(--accent-neon);
+  box-shadow: var(--shadow-neon);
+}
+
+.tagNivel {
+  font-style: normal;
+  font-size: var(--fs-xs);
+  color: var(--text-secondary);
+  border-left: 1px solid var(--border);
+  padding-left: var(--space-2);
+}
+
+.formNovoCompacto {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.formNovoCompacto input {
+  flex: 1;
+  min-width: 220px;
+  max-width: 420px;
+}
+
+.avisoNeutro {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.avisoErro {
+  margin: 0;
+  color: var(--danger);
+  font-size: var(--fs-sm);
+}
+
+.avisoSucesso {
+  margin: 0;
+  color: var(--success);
+  font-size: var(--fs-sm);
+}
+
+.conteudoCentro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-5) 0;
+}
+
+.linkAcao {
+  background: none;
+  border: none;
+  color: var(--accent-neon);
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: var(--fs-sm);
+  margin-left: var(--space-2);
+}
+
+@media (max-width: 768px) {
+  .cabecalho {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

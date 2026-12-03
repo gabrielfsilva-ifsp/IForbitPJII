@@ -1,0 +1,129 @@
+.item {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) 32px;
+  gap: var(--space-3);
+  align-items: start;
+  padding: var(--space-3) var(--space-3) var(--space-3) calc(var(--space-3) - 2px);
+  border-left: 2px solid transparent;
+  border-bottom: 1px solid var(--border);
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.itemNaoLida {
+  border-left-color: var(--accent-neon);
+  background: rgba(57, 255, 20, 0.04);
+}
+
+.itemLida .titulo {
+  color: var(--text-secondary);
+}
+
+.itemLida .mensagem {
+  color: var(--text-disabled);
+}
+
+.iconeCaixa {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  background: var(--bg-tertiary);
+  flex-shrink: 0;
+}
+
+.iconeInfo {
+  color: var(--info);
+}
+
+.iconeNeon {
+  color: var(--accent-neon);
+}
+
+.iconePerigo {
+  color: var(--danger);
+}
+
+.iconeNeutro {
+  color: var(--text-secondary);
+}
+
+.corpo {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.titulo {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+  line-height: 1.5;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mensagem {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-normal);
+  color: var(--text-secondary);
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+}
+
+.mensagemClamp {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.hora {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-normal);
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.acao {
+  flex-shrink: 0;
+  align-self: center;
+}
+
+.botaoCheck {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  transition: color var(--transition-fast), background var(--transition-fast);
+}
+
+.botaoCheck:hover {
+  color: var(--accent-neon);
+  background: rgba(57, 255, 20, 0.08);
+}
+
+.botaoCheck:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(57, 255, 20, 0.15);
+}
+
+.lidaIndicador {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-disabled);
+}

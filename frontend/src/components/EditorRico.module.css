@@ -1,0 +1,212 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  width: 100%;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-3) var(--space-4);
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.grupoBotoes {
+  display: flex;
+  gap: var(--space-1);
+  overflow-x: auto;
+}
+
+.botaoToolbar {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--text-secondary);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition-fast);
+}
+
+.botaoToolbar:hover {
+  color: var(--text-primary);
+  border-color: var(--border);
+  background: rgba(57, 255, 20, 0.06);
+}
+
+.botaoToolbar:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.botaoToolbar.ativo {
+  color: var(--accent-neon);
+  background: rgba(57, 255, 20, 0.12);
+  border-color: var(--accent-neon);
+  box-shadow: var(--shadow-neon);
+}
+
+.botaoSpellCheck {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin-left: auto;
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--text-secondary);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition-fast);
+}
+
+.botaoSpellCheck:hover:not(:disabled) {
+  color: var(--accent-neon);
+  border-color: var(--accent-neon);
+  background: rgba(57, 255, 20, 0.06);
+}
+
+.botaoSpellCheck:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.areaEdicao {
+  width: 100%;
+  min-height: 220px;
+  padding: var(--space-4);
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-size: var(--fs-base);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  outline: none;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.areaEdicao[contenteditable='false'] {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.areaEdicao:focus {
+  border-color: var(--accent-neon);
+  box-shadow: 0 0 0 3px rgba(57, 255, 20, 0.15);
+}
+
+.areaEdicao[data-placeholder]:empty::before {
+  content: attr(data-placeholder);
+  color: var(--text-disabled);
+}
+
+.painelCorrecao {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  width: 100%;
+}
+
+.cabecalhoPainel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.tituloPainel {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+}
+
+.hintDesatualizado {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-normal);
+  color: var(--text-secondary);
+}
+
+.contagemErros {
+  font-size: var(--fs-xs);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.semErros {
+  font-size: var(--fs-xs);
+  color: var(--accent-muted);
+  margin: 0;
+}
+
+.linhaCorrecao {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.palavra {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+  min-width: 120px;
+}
+
+.chips {
+  display: flex;
+  gap: var(--space-1);
+  flex-wrap: wrap;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-normal);
+  color: var(--text-secondary);
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.chip:hover:not(:disabled) {
+  color: var(--accent-neon);
+  border-color: var(--accent-neon);
+  background: rgba(57, 255, 20, 0.06);
+}
+
+.chip:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.painelCorrecao.desatualizado .chip {
+  opacity: 0.5;
+}
+
+.painelCorrecao.desatualizado .chip:hover {
+  color: var(--text-secondary);
+  border-color: var(--border);
+  background: var(--bg-tertiary);
+}

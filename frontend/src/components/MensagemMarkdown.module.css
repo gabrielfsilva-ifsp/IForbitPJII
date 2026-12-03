@@ -1,0 +1,235 @@
+.bloco {
+  color: var(--text-primary);
+  font-size: var(--fs-base);
+  font-weight: var(--fw-normal);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.bloco p {
+  margin: 0 0 var(--space-2);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+.bloco p:last-child {
+  margin-bottom: 0;
+}
+
+.bloco h1,
+.bloco h2,
+.bloco h3,
+.bloco h4,
+.bloco h5,
+.bloco h6 {
+  margin: var(--space-3) 0 var(--space-2);
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  line-height: 1.2;
+}
+
+.bloco h1:first-child,
+.bloco h2:first-child,
+.bloco h3:first-child {
+  margin-top: 0;
+}
+
+.bloco ul,
+.bloco ol {
+  margin: 0 0 var(--space-2);
+  padding-left: var(--space-5);
+  color: var(--text-primary);
+}
+
+.bloco li {
+  margin-bottom: var(--space-1);
+}
+
+.bloco blockquote {
+  margin: 0 0 var(--space-2);
+  padding-left: var(--space-3);
+  border-left: 3px solid var(--border);
+  color: var(--text-secondary);
+}
+
+.bloco table {
+  width: 100%;
+  margin: 0 0 var(--space-2);
+  border-collapse: collapse;
+  font-size: var(--fs-sm);
+}
+
+.bloco th,
+.bloco td {
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--border);
+  text-align: left;
+}
+
+.bloco th {
+  color: var(--text-primary);
+  font-weight: var(--fw-semibold);
+}
+
+.pre {
+  overflow-x: auto;
+  margin: 0 0 var(--space-2);
+  padding: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-tertiary);
+  font-size: var(--fs-xs);
+  line-height: 1.4;
+}
+
+.pre:last-child {
+  margin-bottom: 0;
+}
+
+.codeInline {
+  padding: 2px var(--space-1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-tertiary);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+}
+
+.codeBloco {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+}
+
+.pillDownload {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 2px var(--space-2);
+  border: 1px solid var(--accent-neon);
+  border-radius: var(--radius-full);
+  color: var(--accent-neon);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  transition: box-shadow var(--transition-fast);
+}
+
+.pillDownload:hover {
+  box-shadow: var(--shadow-neon);
+}
+
+.linkExterno {
+  color: var(--info);
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+
+.linkInterno {
+  color: var(--text-primary);
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+
+.imagemFallback {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-1) var(--space-2);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.artigo {
+  max-width: 70ch;
+  margin: 0 auto;
+  line-height: 1.75;
+}
+
+.artigo p {
+  margin-bottom: var(--space-4);
+  line-height: 1.75;
+}
+
+.artigo h1,
+.artigo h2,
+.artigo h3,
+.artigo h4,
+.artigo h5,
+.artigo h6 {
+  color: var(--text-primary);
+  letter-spacing: -0.025em;
+}
+
+.artigo h1 {
+  margin: 0 0 var(--space-5);
+  font-size: clamp(1.85rem, 4vw, 2.6rem);
+  line-height: 1.12;
+}
+
+.artigo h2 {
+  margin: var(--space-8) 0 var(--space-3);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+  font-size: var(--fs-xl);
+}
+
+.artigo h3 {
+  margin: var(--space-6) 0 var(--space-2);
+  font-size: var(--fs-lg);
+}
+
+.artigo h4,
+.artigo h5,
+.artigo h6 {
+  margin: var(--space-5) 0 var(--space-2);
+  font-size: var(--fs-md);
+}
+
+.artigo blockquote {
+  margin: var(--space-5) 0;
+  padding: var(--space-3) var(--space-4);
+  border-left-color: var(--accent-muted);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  background: rgba(105, 217, 141, 0.045);
+}
+
+.artigo blockquote p {
+  color: var(--text-secondary);
+}
+
+.artigo table {
+  display: block;
+  overflow-x: auto;
+  margin: var(--space-5) 0;
+}
+
+.artigo th,
+.artigo td {
+  min-width: 120px;
+  padding: var(--space-2) var(--space-3);
+}
+
+.artigo img {
+  height: auto;
+  margin: var(--space-5) auto var(--space-2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.24);
+}
+
+.artigo li::marker {
+  color: var(--accent-muted);
+}
+
+@media (max-width: 640px) {
+  .artigo h1 {
+    font-size: 1.8rem;
+  }
+
+  .artigo h2 {
+    font-size: 1.35rem;
+  }
+}

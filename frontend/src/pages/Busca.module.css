@@ -1,0 +1,217 @@
+.pagina {
+  min-height: 100dvh;
+  background:
+    radial-gradient(ellipse at 15% 0%, rgba(57, 255, 20, 0.05) 0%, transparent 45%),
+    transparent;
+}
+
+.conteudo {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4) var(--space-10);
+}
+
+.titulo {
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-semibold);
+  margin-bottom: var(--space-2);
+}
+
+.subtitulo {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-5);
+}
+
+.campoBusca {
+  position: relative;
+  margin-bottom: var(--space-6);
+}
+
+.campoBuscaIcone {
+  position: absolute;
+  top: 50%;
+  left: var(--space-4);
+  transform: translateY(-50%);
+  color: var(--text-secondary);
+  pointer-events: none;
+}
+
+.campoBuscaEntrada {
+  width: 100%;
+
+  padding: var(--space-3) var(--space-4) var(--space-3)
+    calc(var(--space-4) + 16px + var(--space-2));
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-size: var(--fs-base);
+  font-family: var(--font-sans);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  outline: none;
+}
+
+.campoBuscaEntrada:focus {
+  border-color: var(--accent-neon);
+  box-shadow: 0 0 0 3px rgba(57, 255, 20, 0.15);
+}
+
+.campoBuscaEntrada::placeholder {
+  color: var(--text-disabled);
+}
+
+.cabecalhoResultados {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.tituloSecao {
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  line-height: 1.2;
+}
+
+.contagem {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  padding: 1px var(--space-2);
+  background: rgba(57, 255, 20, 0.15);
+  color: var(--accent-neon);
+  border: 1px solid rgba(57, 255, 20, 0.3);
+  border-radius: var(--radius-full);
+}
+
+.buscando {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-3);
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--space-4);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.card:hover {
+  border-color: var(--accent-muted);
+  background: var(--bg-elevated);
+}
+
+.cardIcone {
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  background: rgba(57, 255, 20, 0.08);
+  color: var(--accent-muted);
+}
+
+.cardNome {
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  line-height: 1.2;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cardMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.badgeCategoria {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  padding: 1px var(--space-2);
+  background: rgba(57, 255, 20, 0.15);
+  color: var(--accent-neon);
+  border: 1px solid rgba(57, 255, 20, 0.3);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cardStatus {
+  font-size: var(--fs-xs);
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.estadoVazio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-8) var(--space-4);
+  color: var(--text-secondary);
+  font-size: var(--fs-base);
+  text-align: center;
+}
+
+.iconePrincipal {
+  color: var(--accent-muted);
+}
+
+.dica {
+  font-size: var(--fs-sm);
+}
+
+.centro {
+  padding: var(--space-10) var(--space-4);
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.painelErro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  background: var(--bg-secondary);
+  border: 1px solid var(--danger);
+  border-radius: var(--radius-lg);
+}
+
+.painelErroTexto {
+  color: var(--danger);
+  font-size: var(--fs-base);
+  line-height: 1.6;
+}
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+@media (max-width: 767px) {
+  .conteudo {
+    padding: var(--space-5) var(--space-4) var(--space-8);
+  }
+}

@@ -1,0 +1,195 @@
+.fundo {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 90% 60% at 50% -10%, rgba(57, 255, 20, 0.035), transparent 60%),
+    radial-gradient(ellipse 70% 50% at 90% 110%, rgba(74, 157, 255, 0.075), transparent 65%),
+    linear-gradient(180deg, #080b12 0%, #0d1220 55%, #080b12 100%);
+}
+
+.nebulosa {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  will-change: transform;
+}
+
+.nebulosaVerde {
+  width: 46vw;
+  height: 46vw;
+  min-width: 420px;
+  min-height: 420px;
+  top: -14%;
+  left: -10%;
+  background: radial-gradient(circle, rgba(57, 255, 20, 0.055), transparent 70%);
+  animation: derivar 52s ease-in-out infinite alternate;
+}
+
+.nebulosaAzul {
+  width: 52vw;
+  height: 52vw;
+  min-width: 460px;
+  min-height: 460px;
+  bottom: -20%;
+  right: -12%;
+  background: radial-gradient(circle, rgba(74, 157, 255, 0.09), transparent 70%);
+  animation: derivar 64s ease-in-out infinite alternate-reverse;
+}
+
+.nebulosaNoite {
+  width: 38vw;
+  height: 38vw;
+  min-width: 360px;
+  min-height: 360px;
+  top: 42%;
+  left: 38%;
+  background: radial-gradient(circle, rgba(26, 26, 46, 0.75), transparent 70%);
+  animation: derivar 70s ease-in-out infinite alternate;
+}
+
+@keyframes derivar {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(6vw, 4vh, 0) scale(1.12);
+  }
+}
+
+.estrela {
+  position: absolute;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.65);
+  animation-name: piscar;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  will-change: opacity;
+}
+
+@keyframes piscar {
+  0%,
+  100% {
+    opacity: 0.15;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+.cometa {
+  position: absolute;
+  width: 130px;
+  height: 2px;
+  border-radius: var(--radius-full);
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0));
+  transform: rotate(-24deg);
+  opacity: 0;
+}
+
+.cometa::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.9);
+}
+
+.cometaUm {
+  top: 18%;
+  left: -160px;
+  animation: cruzar 16s linear infinite;
+  animation-delay: 4s;
+}
+
+.cometaDois {
+  top: 64%;
+  left: -160px;
+  transform: rotate(-16deg) scaleX(-1);
+  animation: cruzar 22s linear infinite;
+  animation-delay: 13s;
+}
+
+@keyframes cruzar {
+  0% {
+    transform: translateX(0) rotate(-24deg);
+    opacity: 0;
+  }
+  4% {
+    opacity: 0.85;
+  }
+  18% {
+    transform: translateX(115vw) rotate(-24deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(115vw) rotate(-24deg);
+    opacity: 0;
+  }
+}
+
+.cometaDois {
+  animation-name: cruzarInvertido;
+}
+
+@keyframes cruzarInvertido {
+  0% {
+    transform: translateX(0) rotate(-16deg) scaleX(-1);
+    opacity: 0;
+  }
+  3% {
+    opacity: 0.7;
+  }
+  16% {
+    transform: translateX(118vw) rotate(-16deg) scaleX(-1);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(118vw) rotate(-16deg) scaleX(-1);
+    opacity: 0;
+  }
+}
+
+.iconeFlutuante {
+  position: absolute;
+  color: var(--accent-neon);
+  animation-name: flutuar;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+@keyframes flutuar {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  33% {
+    transform: translate3d(14px, -18px, 0) rotate(3deg);
+  }
+  66% {
+    transform: translate3d(-10px, 10px, 0) rotate(-3deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nebulosa,
+  .estrela,
+  .cometa,
+  .iconeFlutuante {
+    animation: none !important;
+  }
+
+  .cometa {
+    opacity: 0 !important;
+  }
+}

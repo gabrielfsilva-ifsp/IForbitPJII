@@ -1,0 +1,55 @@
+.corpo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.titulo {
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  line-height: 1.2;
+  color: var(--text-primary);
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.meta {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.meta strong {
+  color: var(--text-primary);
+  font-weight: var(--fw-semibold);
+}
+
+.conviteTexto {
+  font-size: var(--fs-base);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.dica {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.erroInline {
+  font-size: var(--fs-sm);
+  color: var(--danger);
+  margin: 0;
+}
+
+.carregando {
+  color: var(--text-secondary);
+  font-size: var(--fs-base);
+  text-align: center;
+  margin: 0;
+}
+
+.iconeInvalido {
+  color: var(--text-secondary);
+  align-self: center;
+}

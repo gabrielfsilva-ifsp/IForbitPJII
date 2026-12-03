@@ -1,0 +1,75 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: var(--space-3) var(--space-5);
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  white-space: nowrap;
+  user-select: none;
+  transition: transform var(--transition-fast), background var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast), color var(--transition-fast);
+}
+
+.primario {
+  color: #071006;
+  background: var(--accent-neon);
+  box-shadow: 0 8px 22px rgba(57, 255, 20, 0.14);
+}
+
+.primario:hover {
+  background: #73ff5c;
+  box-shadow: 0 10px 26px rgba(57, 255, 20, 0.2);
+  transform: translateY(-1px);
+}
+
+.primario:active {
+  transform: translateY(0) scale(0.985);
+}
+
+.secundario {
+  border-color: rgba(105, 217, 141, 0.28);
+  color: var(--accent-muted);
+  background: rgba(105, 217, 141, 0.045);
+}
+
+.secundario:hover {
+  border-color: rgba(57, 255, 20, 0.46);
+  color: var(--accent-neon);
+  background: rgba(57, 255, 20, 0.08);
+}
+
+.perigo {
+  color: #fff;
+  background: var(--danger);
+}
+
+.perigo:hover {
+  background: #ff6666;
+  transform: translateY(-1px);
+}
+
+.bloqueia {
+  width: 100%;
+}
+
+.btn:disabled,
+.btn[aria-busy='true'] {
+  cursor: not-allowed;
+  opacity: 0.5;
+  transform: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn {
+    transition: none;
+  }
+
+  .primario:hover,
+  .perigo:hover {
+    transform: none;
+  }
+}

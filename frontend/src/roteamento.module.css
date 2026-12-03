@@ -1,0 +1,50 @@
+.paginaAnimada {
+  min-height: 100dvh;
+}
+
+.animadaA {
+  animation: entrarPaginaA var(--transition-spring) backwards;
+}
+
+.animadaB {
+  animation: entrarPaginaB var(--transition-spring) backwards;
+}
+
+@keyframes entrarPaginaA {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.992);
+    filter: blur(7px);
+  }
+  65% {
+    filter: blur(0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+@keyframes entrarPaginaB {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.992);
+    filter: blur(7px);
+  }
+  65% {
+    filter: blur(0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animadaA,
+  .animadaB {
+    animation: none;
+  }
+}

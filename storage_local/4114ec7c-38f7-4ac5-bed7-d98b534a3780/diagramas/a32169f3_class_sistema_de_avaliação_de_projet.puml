@@ -1,0 +1,69 @@
+@startuml
+skinparam classBackgroundColor #1A1A2E
+skinparam classBorderColor #39FF14
+skinparam classHeaderBackgroundColor #0D0D1A
+skinparam classFontColor #FFFFFF
+skinparam packageBackgroundColor #0D0D1A
+skinparam packageBorderColor #39FF14
+skinparam packageFontColor #39FF14
+skinparam arrowColor #39FF14
+skinparam linetype ortho
+skinparam nodesep 60
+skinparam ranksep 60
+
+package "Controllers" {
+  class ProjetoController {
+    + criar(): Response
+    + listar(): Response
+    + editar(id): Response
+    + submeter(): Response
+  }
+}
+
+package "Services" {
+  class AvaliacaoService {
+    - _dao: AvaliacaoDAO
+    + avaliar(projeto, criterios): Nota
+    + calcular_media(): Float
+  }
+}
+
+package "DAO" {
+  class ProjetoDAO {
+    - _tabela: str
+    + inserir(dados): dict
+    + buscar_por_id(id): Projeto
+    + listar_por_lider(id): List
+  }
+}
+
+package "Models" {
+  class Projeto {
+    + id: UUID
+    + nome: str
+    + status: str
+    + from_dict(d): Projeto
+    + to_dict(): dict
+  }
+
+  class Usuario {
+    + id: UUID
+    + nome: str
+    + email: str
+    + autenticar(): bool
+  }
+
+  class Avaliacao {
+    + id: UUID
+    + nota: Float
+    + criterios: Map
+    + registrar(): void
+  }
+}
+
+ProjetoController --> ProjetoService : usa
+AvaliacaoService --> ProjetoDAO : usa
+ProjetoDAO --> Projeto : retorna
+Projeto --> Avaliacao : gera
+Usuario --> Projeto : lidera
+@enduml

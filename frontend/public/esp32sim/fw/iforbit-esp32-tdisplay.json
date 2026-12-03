@@ -1,0 +1,5 @@
+{
+ "board": "ttgo-tdisplay", "flash_mb": 4, "psram_mb": 0,
+ "files": { "rom": "esp32_rev300_rom.elf", "bootloader": "public/schematik-tdisplay-bootloader.bin", "ptable": "public/schematik-tdisplay-ptable.bin", "app": "public/schematik-tdisplay-app.bin" },
+ "display_rotate": 270
+}

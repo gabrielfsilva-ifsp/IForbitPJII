@@ -1,0 +1,187 @@
+.pagina {
+  min-height: 100dvh;
+}
+
+.conteudo {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4) calc(var(--space-10) + 90px);
+}
+
+.heroDash {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-6);
+  margin-bottom: var(--space-6);
+  padding: var(--space-6);
+  border-radius: 24px;
+}
+
+.heroTexto {
+  min-width: 0;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: var(--space-2);
+  color: var(--accent-muted);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.09em;
+}
+
+.saudacao {
+  font-size: clamp(1.85rem, 4vw, 2.7rem);
+  letter-spacing: -0.04em;
+}
+
+.neon {
+  color: var(--accent-neon);
+}
+
+.subtitulo {
+  max-width: 64ch;
+  margin-top: var(--space-2);
+  font-size: var(--fs-base);
+  line-height: 1.65;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.cardSecao {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-height: 168px;
+  padding: var(--space-5);
+  overflow: hidden;
+  border-radius: 20px;
+  text-align: left;
+  cursor: pointer;
+  transition: transform var(--transition-normal), border-color var(--transition-normal), background var(--transition-normal);
+}
+
+.cardSecao:hover {
+  transform: translateY(-3px);
+  border-color: rgba(105, 217, 141, 0.28);
+}
+
+.cardSecao:focus-visible {
+  outline: 2px solid var(--accent-neon);
+  outline-offset: 3px;
+}
+
+.cardTopo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-3);
+}
+
+.cardIcone {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(105, 217, 141, 0.13);
+  border-radius: 13px;
+  background: rgba(105, 217, 141, 0.065);
+  color: var(--accent-muted);
+}
+
+.cardSeta {
+  color: var(--text-disabled);
+  transition: color var(--transition-fast), transform var(--transition-fast);
+}
+
+.cardSecao:hover .cardSeta {
+  color: var(--accent-neon);
+  transform: translate(2px, -2px);
+}
+
+.cardNome {
+  color: var(--text-primary);
+  font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
+  letter-spacing: -0.015em;
+}
+
+.cardHint {
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+}
+
+.cardIndice {
+  position: absolute;
+  right: var(--space-4);
+  bottom: var(--space-3);
+  color: rgba(255, 255, 255, 0.1);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xl);
+  pointer-events: none;
+}
+
+.centro {
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  padding: var(--space-4);
+  color: var(--text-secondary);
+}
+
+.centroFalha {
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  padding: var(--space-4);
+  color: var(--danger);
+}
+
+@media (max-width: 900px) {
+  .grade {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .heroDash {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .conteudo {
+    padding: var(--space-4) var(--space-4) calc(var(--space-8) + 82px);
+  }
+
+  .heroDash {
+    padding: var(--space-5);
+    border-radius: 20px;
+  }
+
+  .grade {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+
+  .cardSecao {
+    min-height: 150px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cardSecao,
+  .cardSeta {
+    transition: none;
+  }
+
+  .cardSecao:hover,
+  .cardSecao:hover .cardSeta {
+    transform: none;
+  }
+}
